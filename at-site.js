@@ -13,11 +13,6 @@ window.AT_SITE = {
    "current": false
   },
   {
-   "label": "Picture QBank",
-   "url": "https://zbenja168.github.io/gi-picqbank/",
-   "current": false
-  },
-  {
    "label": "Games",
    "url": "https://zbenja168.github.io/gi-dragndrop/gi_index.html",
    "current": true
