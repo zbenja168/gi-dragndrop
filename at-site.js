@@ -2,7 +2,7 @@
    Do not edit by hand: change courses.json and re-run the sync. */
 window.AT_SITE = {
  "course": "Gastrointestinal",
- "title": "Gastrointestinal Games",
+ "title": "Gastrointestinal Study Games",
  "kind": "game",
  "accent": "#f97316",
  "onAccent": "#0f172a",
@@ -13,13 +13,18 @@ window.AT_SITE = {
    "current": false
   },
   {
-   "label": "Games",
+   "label": "Study Games",
    "url": "https://zbenja168.github.io/gi-dragndrop/gi_index.html",
    "current": true
   },
   {
    "label": "3D Anatomy",
    "url": "https://zbenja168.github.io/anatomy-3d/?s=gi",
+   "current": false
+  },
+  {
+   "label": "Brick Buzz",
+   "url": "https://zbenja168.github.io/BuzzCards/?c=gi",
    "current": false
   }
  ],
